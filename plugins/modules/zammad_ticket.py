@@ -410,7 +410,7 @@ def run_module():
             ticket_data, status_code = create_ticket(module, zammad_access, ticket_data)
 
             if isinstance(ticket_data, list):
-                ticket_id = ticket_data.get[0]("id")
+                ticket_id = ticket_data.get("id")
             else:
                 ticket_id = ticket_data["id"]
 
